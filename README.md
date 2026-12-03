@@ -1,6 +1,8 @@
 
 # GLOBAL CANCER RESEARCH: RESEARCH AREAS, METHODS AND EMERGING TECHNOLOGIES
 
+Hemant Thapa
+
 ## 1. Major Types of Cancer Research
 
 1. Cancer Genetics
