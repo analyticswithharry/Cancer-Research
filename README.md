@@ -176,7 +176,7 @@
 9. The Cancer Imaging Archive (TCIA)
    https://www.cancerimagingarchive.net/
 
-## 9. Recommended Research Areas for AI and Data Science
+## 9. Research Areas 
 
 1. Early Cancer Detection
 2. Multimodal Cancer Prediction
@@ -201,9 +201,6 @@ A strong cancer research project should investigate:
 6. What research methodology is appropriate?
 7. How can the proposed approach be validated?
 8. What measurable scientific contribution can the research make?
-
-IMPORTANT:
-A research topic is not necessarily novel simply because it combines cancer and AI. Genuine research novelty requires a clearly identified gap, a defensible contribution and appropriate validation.
 
 
 CANCER GENETICS - DATASET SOURCES
